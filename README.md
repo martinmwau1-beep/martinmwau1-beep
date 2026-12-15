@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="data-detective-banner1.png" width="100%">
+  <img src="vintage%20data%20detective%20banner1.JPG"
+       alt="Martin The Data Nerd - Vintage Data Detective"
+       width="100%">
 </p>
 # 👋 Hey, I'm Martin — The Data Nerd 🧠
 
