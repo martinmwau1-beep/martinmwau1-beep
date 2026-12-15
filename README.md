@@ -1,16 +1,71 @@
-## Hi there 👋
+# 👋 Hey, I'm Martin — The Data Nerd 🧠
 
-<!--
-**martinmwau1-beep/martinmwau1-beep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🦊 Turning Data Into Intelligence, One Model at a Time.
 
-Here are some ideas to get you started:
+I'm an aspiring **Data Scientist** passionate about uncovering hidden patterns, building predictive models, and using data and AI to solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I believe every dataset has a story. I'm here to find it!
+
+---
+
+### 🧰 My Data Science Toolkit
+
+**Languages & Data Manipulation**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+**Machine Learning & AI**
+
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+**Visualization & Tools**
+
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+### 🔬 What I'm Working On
+
+- 🤖 Building machine learning and predictive models.
+- 📊 Exploring datasets and uncovering meaningful insights.
+- 🌍 Developing data-driven solutions to African challenges.
+- 🧠 Exploring Artificial Intelligence and deep learning.
+- 🚀 Building projects that turn raw data into actionable intelligence.
+
+---
+
+### 🏆 Featured Projects
+
+| Project | Description |
+|---|---|
+| 📈 Investment Readiness Prediction | Predicting investment participation using household survey data. |
+
+---
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=martinmwau1-beep&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=martinmwau1-beep&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+### 🎯 My Philosophy
+
+*"Data is everywhere. Insights are hidden. My job is to find them."*
+
+🐍 Eat. Sleep. Code. Analyse. Repeat.
+
+---
+
+### 🤝 Let's Connect
+
+I'm always open to learning, collaboration, data science opportunities and interesting projects.
+
+🌍 Kenya | 💻 Open to Data Science Opportunities
