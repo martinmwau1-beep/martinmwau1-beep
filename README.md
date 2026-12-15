@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="data-detective-banner1.png" width="100%">
+</p>
 # 👋 Hey, I'm Martin — The Data Nerd 🧠
 
 ### 🦊 Turning Data Into Intelligence, One Model at a Time.
