@@ -1,7 +1,8 @@
 <p align="center">
   <img src="vintage%20data%20detective%20banner2.JPG"
        alt="Martin The Data Nerd - Vintage Data Detective"
-       width="100%">
+       width="100%",
+       style="border-radius: 15px;">
 </p>
 
 # 👋 Hey, I'm Martin — The Data Nerd 🧠
