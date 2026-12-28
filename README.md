@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="vintage%20data%20detective%20banner2.JPG"
+  <img src="Futuristic Data Analytics Banner.png"
        alt="Martin The Data Nerd - Vintage Data Detective"
        width="100%">
 </p>
