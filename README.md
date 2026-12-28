@@ -77,6 +77,7 @@ I believe every dataset has a story. I'm here to find it!
 I'm always open to learning, collaboration, data science opportunities and interesting projects.
 
 🌍 Kenya | 💻 Open to Data Science Opportunities
+
 🔗 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/martin-mwau-934781456)
 
 💻 **GitHub:** [View my projects](https://github.com/martinmwau1-beep)
