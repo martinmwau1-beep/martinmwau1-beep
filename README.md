@@ -51,7 +51,8 @@ I believe every dataset has a story. I'm here to find it!
 
 | Project | Description |
 |---|---|
-| 📈 Investment Readiness Prediction | Predicting investment participation using household survey data. |
+| 📈 [Investment Readiness Prediction – Streamlit App](https://predictiveminds.streamlit.app/) | Interactive application for assessing investment readiness using Kenya's household financial inclusion data. |
+| 💻 [Investment Readiness Prediction – GitHub Repository](https://github.com/cyrus1557/investment-readiness-capstone-project) | Project source code, data analysis, predictive modelling, and implementation. |
 
 ---
 
