@@ -4,7 +4,6 @@
        width="40%"
        align="right
       
-
   ## 👋 Hey, I'm Martin — The Data Nerd
   <strong>🧠 DATA SCIENCE & ANALYTICS</strong>
 
