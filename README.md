@@ -4,7 +4,7 @@
        alt="Martin - The Data Nerd"
        width="40%"
        align="right"
-       vspace="20">
+       vspace="50">
 
   ## 👋 Hey, I'm Martin — The Data Nerd
   <br><br>
