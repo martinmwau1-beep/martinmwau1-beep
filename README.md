@@ -4,14 +4,7 @@
        width="100%">
 </p
   
-<div align="center">
-<h1>Hi, I'm Martin Mwau 👋</h1>
-<a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=378ADD&center=true&vCenter=true&width=500&lines=Data+Analyst;Data+Scientist" alt="Typing SVG" /> </a>
-Profile Views
-</div>
-
-# 👋 Hey, I'm Martin — The Data Nerd 🧠 
-<a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=378ADD&center=true&vCenter=true&width=500&lines=Data+Analyst;Data+Scientist" alt="Typing SVG" /> </a>
+# 👋 Hey, I'm Martin — The Data Nerd 🧠 <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=378ADD&center=true&vCenter=true&width=500&lines=Data+Analyst;Data+Scientist" alt="Typing SVG" /> </a>
 
 ### 🦊 Turning Data Into Intelligence, One Model at a Time.
 
