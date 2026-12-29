@@ -59,11 +59,15 @@ I believe every dataset has a story. I'm here to find it!
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=martinmwau1-beep&show_icons=true&count_private=true&theme=dark&bg_color=151515&hide_border=true" alt="Martin's GitHub Stats" />
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=martinmwau1-beep&layout=compact&theme=dark&bg_color=151515&hide_border=true" alt="Martin's Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=martinmwau1-beep&show_icons=true&count_private=true&theme=dark&bg_color=151515&hide_border=true" width="49%" alt="Martin's GitHub Stats" />
 
-  <img src="https://streak-stats.demolab.com/?user=martinmwau1-beep&theme=dark&background=151515&hide_border=true" alt="Martin's GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=martinmwau1-beep&layout=compact&theme=dark&bg_color=151515&hide_border=true" width="40%" alt="Martin's Top Languages" />
+
+  <br/><br/>
+
+  <img src="https://streak-stats.demolab.com/?user=martinmwau1-beep&theme=dark&background=151515&hide_border=true" width="65%" alt="Martin's GitHub Streak" />
+
 </div>
 
 ----
