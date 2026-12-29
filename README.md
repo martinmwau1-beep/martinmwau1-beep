@@ -6,7 +6,7 @@
        width="40%"
        align="right"
        
-  <br><br>
+  <br>
   <strong>🧠 DATA SCIENCE & ANALYTICS</strong>
   <br><br>
   <a href="https://git.io/typing-svg">
