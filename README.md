@@ -39,31 +39,15 @@ I believe every dataset has a story. I'm here to find it!
 </p>
 ---
 
-🔬 What I'm Exploring
+## 🔬 What I'm Exploring
 
-Area
-
-Current Focus
-
-🤖 Machine Learning
-
-Predictive modelling and model evaluation
-
-📊 Data Analytics
-
-Data exploration and statistical insights
-
-🌍 African Innovation
-
-Data-driven solutions to African challenges
-
-🧠 Artificial Intelligence
-
-Exploring AI and deep learning
-
-🚀 Applied Data Science
-
-Turning raw data into actionable intelligence
+| Area                       | Current Focus                                 |
+| -------------------------- | --------------------------------------------- |
+| 🤖 Machine Learning        | Predictive modelling and model evaluation     |
+| 📊 Data Analytics          | Data exploration and statistical insights     |
+| 🌍 African Innovation      | Data-driven solutions to African challenges   |
+| 🧠 Artificial Intelligence | Exploring AI and deep learning                |
+| 🚀 Applied Data Science    | Turning raw data into actionable intelligence |
 
 ---
 
