@@ -56,13 +56,16 @@ I believe every dataset has a story. I'm here to find it!
 
 ---
 
-### 📊 GitHub Statistics
+## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=martinmwau1-beep&show_icons=true&theme=tokyonight&hide_border=true)
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=martinmwau1-beep&show_icons=true&count_private=true&theme=dark&bg_color=151515&hide_border=true" alt="Martin's GitHub Stats" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=martinmwau1-beep&layout=compact&theme=tokyonight&hide_border=true)
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=martinmwau1-beep&layout=compact&theme=dark&bg_color=151515&hide_border=true" alt="Martin's Top Languages" />
 
----
+  <img src="https://streak-stats.demolab.com/?user=martinmwau1-beep&theme=dark&background=151515&hide_border=true" alt="Martin's GitHub Streak" />
+</div>
+
 
 ### 🎯 My Philosophy
 
