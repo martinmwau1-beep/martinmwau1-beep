@@ -90,30 +90,30 @@ An interactive data science project exploring factors associated with formal inv
 
 ## 🎯 My Philosophy
 
-\<p align="center">
-&#x20; \<i>"Data is everywhere. Insights are hidden. My job is to find them."\</i>
-\</p>
+<p align="center">
+  <i>"Data is everywhere. Insights are hidden. My job is to find them."</i>
+</p>
 
-\<p align="center">
-&#x20; 🐍 EAT. SLEEP. CODE. ANALYSE. REPEAT.
-\</p>
+<p align="center">
+  🐍 EAT. SLEEP. CODE. ANALYSE. REPEAT.
+</p>
 
 ---
 
 ## 🤝 Let's Connect
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/martin-mwau-934781456/](https://www.linkedin.com/in/martin-mwau-934781456/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn">
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/martinmwau1-beep](https://github.com/martinmwau1-beep)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">
-&#x20; \</a>
-&#x20; \<a href="[https://predictiveminds.streamlit.app/](https://predictiveminds.streamlit.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge\&logo=streamlit\&logoColor=white)" alt="Portfolio">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/martin-mwau-934781456/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://github.com/martinmwau1-beep">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="https://predictiveminds.streamlit.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge&logo=streamlit&logoColor=white" alt="Portfolio">
+  </a>
+</p>
 
-\<p align="center">
-&#x20; 🌍 Kenya | 💻 Open to Data Science Opportunities
-\</p>
+<p align="center">
+  🌍 Kenya | 💻 Open to Data Science Opportunities
+</p>
