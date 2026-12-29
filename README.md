@@ -1,7 +1,7 @@
  <p align="left">
   <img src="Futuristic Data Analytics Banner.png"
        alt="Martin - The Data Nerd"
-       width="40%"
+       width="50%"
        align="left">
 
   <h2>👋 Hey, I'm Martin — The Data Nerd</h2>
