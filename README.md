@@ -13,7 +13,6 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=378ADD&center=false&vCenter=true&width=420&lines=Turning+Data+Into+Intelligence;Exploring+Machine+Learning;Building+Predictive+Models;Transforming+Data+Into+Insights" alt="Typing SVG">
   </a>
 </div>
-<br clear="all">
 
 ---
 
@@ -48,6 +47,7 @@ I believe every dataset has a story. I'm here to find it!
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </p>
+
 ---
 
 ## 🔬 What I'm Exploring
