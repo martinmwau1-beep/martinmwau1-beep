@@ -1,17 +1,20 @@
-
-<div align="left">
+ <p align="left">
   <img src="Futuristic Data Analytics Banner.png"
        alt="Martin - The Data Nerd"
-       width="35%"
-       align="left">
+       width="33%"
+       align="right">
 
-  <h2>👋 Hey, I'm Martin — The Data Nerd</h2>
+  ### 👋 Hey, I'm Martin — The Data Nerd
+
   <strong>🧠 DATA SCIENCE & ANALYTICS</strong>
+
   <br><br>
+
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=378ADD&center=false&vCenter=true&width=420&lines=Turning+Data+Into+Intelligence;Exploring+Machine+Learning;Building+Predictive+Models;Transforming+Data+Into+Insights" alt="Typing SVG">
   </a>
-</div>
+</p>
+
 <br clear="left">
 
 ---
