@@ -3,7 +3,7 @@
        alt="Martin - The Data Nerd"
        width="40%"
        align="right
-       z-index: 9999;
+      
 
   ## 👋 Hey, I'm Martin — The Data Nerd
   <strong>🧠 DATA SCIENCE & ANALYTICS</strong>
