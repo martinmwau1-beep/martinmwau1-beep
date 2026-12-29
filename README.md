@@ -68,12 +68,6 @@ An interactive data science project exploring factors associated with formal inv
 
 ---
 
----
-
-### 👀 Profile Visitors
-
-![Profile Views](https://komarev.com/ghpvc/?username=martinmwau1-beep&color=blue&style=for-the-badge&label=PROFILE+VIEWS)
-
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -108,9 +102,6 @@ An interactive data science project exploring factors associated with formal inv
   </a>
   <a href="https://github.com/martinmwau1-beep">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://predictiveminds.streamlit.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge&logo=streamlit&logoColor=white" alt="Portfolio">
   </a>
 </p>
 
