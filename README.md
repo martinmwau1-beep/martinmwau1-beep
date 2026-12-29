@@ -4,15 +4,16 @@
        width="100%">
 </p>
   
-# 👋 Hey, I'm Martin — The Data Nerd | DATA SCIENCE & ANALYTICS 🧠 
+# 👋 Hey, I'm Martin — The Data Nerd | DATA SCIENCE & ANALYTICS 🧠
+
 <p align="center">
-&#x20; <a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-&#x20;   <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=378ADD&center=true&vCenter=true&width=600&lines=Turning+Data+Into+Intelligence;Exploring+Machine+Learning;Building+Predictive+Models;Transforming+Data+Into+Insights](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=20\&pause=1000\&color=378ADD\&center=true\&vCenter=true\&width=600\&lines=Turning+Data+Into+Intelligence;Exploring+Machine+Learning;Building+Predictive+Models;Transforming+Data+Into+Insights)" alt="Typing SVG">
-&#x20; </a>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=378ADD&center=true&vCenter=true&width=600&lines=Turning+Data+Into+Intelligence;Exploring+Machine+Learning;Building+Predictive+Models;Transforming+Data+Into+Insights" alt="Typing SVG">
+  </a>
 </p>
 
 <p align="center">
-&#x20; <img src="[https://komarev.com/ghpvc/?username=martinmwau1-beep&style=for-the-badge&color=blue&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=martinmwau1-beep\&style=for-the-badge\&color=blue\&label=PROFILE+VISITORS)" alt="Profile Visitors">
+  <img src="https://komarev.com/ghpvc/?username=martinmwau1-beep&style=for-the-badge&color=blue&label=PROFILE+VISITORS" alt="Profile Visitors">
 </p>
 
 ---
