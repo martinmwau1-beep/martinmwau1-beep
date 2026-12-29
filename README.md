@@ -56,6 +56,10 @@ I believe every dataset has a story. I'm here to find it!
 
 ---
 
+### 👀 Profile Visitors
+
+![Profile Views](https://komarev.com/ghpvc/?username=martinmwau1-beep&color=blue&style=for-the-badge&label=PROFILE+VIEWS)
+
 ## 📊 GitHub Stats
 
 <div align="center">
