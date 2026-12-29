@@ -10,22 +10,15 @@
   <strong>🧠 DATA SCIENCE & ANALYTICS</strong>
 </p>
 
-<table>
-  <tr>
-    <td width="35%" align="center">
-      <img src="https://raw.githubusercontent.com/ryanholbrook/decision-boundaries-animations/master/nn_mix.gif" width="220" alt="Animated neural network learning a decision boundary">
-    </td>
-    <td width="65%" align="center">
-      <a href="https://git.io/typing-svg">
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=378ADD&center=true&vCenter=true&width=420&lines=Turning+Data+Into+Intelligence;Exploring+Machine+Learning;Building+Predictive+Models;Transforming+Data+Into+Insights" alt="Typing SVG">
-      </a>
-    </td>
-  </tr>
-</table>
-
 <p align="center">
-  <sub>Neural network animation credit: Ryan Holbrook, CC BY 4.0.</sub>
+  <img src="https://gifdb.com/images/high/coding-animated-laptop-flow-stream-ja04010rm5o68zfk.gif" width="200" align="left" alt="Cartoon-style coding animation">
+
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=378ADD&center=true&vCenter=true&width=420&lines=Turning+Data+Into+Intelligence;Exploring+Machine+Learning;Building+Predictive+Models;Transforming+Data+Into+Insights" alt="Typing SVG">
+  </a>
 </p>
+
+<br clear="left">
 ---
 
 ### 🦊 Turning Data Into Intelligence, One Model at a Time.
