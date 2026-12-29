@@ -60,13 +60,13 @@ I believe every dataset has a story. I'm here to find it!
 
 <div align="center">
 
-  <img src="https://github-stats-extended.vercel.app/api?username=martinmwau1-beep&show_icons=true&count_private=true&theme=dark&bg_color=151515&hide_border=true" width="49%" alt="Martin's GitHub Stats" />
+<img src="https://github-stats-extended.vercel.app/api?username=martinmwau1-beep&show_icons=true&theme=dark&bg_color=151515&hide_border=true" width="42%" />
 
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=martinmwau1-beep&layout=compact&theme=dark&bg_color=151515&hide_border=true" width="40%" alt="Martin's Top Languages" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=martinmwau1-beep&layout=compact&theme=dark&bg_color=151515&hide_border=true" width="35%" />
 
-  <br/><br/>
+<br/>
 
-  <img src="https://streak-stats.demolab.com/?user=martinmwau1-beep&theme=dark&background=151515&hide_border=true" width="65%" alt="Martin's GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=martinmwau1-beep&theme=dark&background=151515&hide_border=true" width="50%" />
 
 </div>
 ----
