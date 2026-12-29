@@ -1,93 +1,106 @@
-<p align="center">
-  <img src="Futuristic Data Analytics Banner.png"
-       alt="Martin The Data Nerd - Vintage Data Detective"
-       width="100%">
-</p>
-  
-# 👋 Hey, I'm Martin — The Data Nerd 🧠 <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=378ADD&center=true&vCenter=true&width=500&lines=Data+Analyst;Data+Scientist" alt="Typing SVG" /> </a>
+&#x20;\<p align="center">
+&#x20; \<img src="Futuristic Data Analytics Banner.png" alt="Martin - The Data Nerd" width="100%">
+\</p>
 
-### 🦊 Turning Data Into Intelligence, One Model at a Time.
+\<h1 align="center">👋 Hey, I'm Martin Mwau\</h1>
 
-I'm an aspiring **Data Scientist** passionate about uncovering hidden patterns, building predictive models, and using data and AI to solve real-world problems.
+\<h3 align="center">🧠 THE DATA NERD | DATA SCIENCE & ANALYTICS\</h3>
 
-I believe every dataset has a story. I'm here to find it!
+\<p align="center">
+&#x20; \<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
+&#x20;   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=378ADD&center=true&vCenter=true&width=600&lines=Turning+Data+Into+Intelligence;Exploring+Machine+Learning;Building+Predictive+Models;Transforming+Data+Into+Insights](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=20\&pause=1000\&color=378ADD\&center=true\&vCenter=true\&width=600\&lines=Turning+Data+Into+Intelligence;Exploring+Machine+Learning;Building+Predictive+Models;Transforming+Data+Into+Insights)" alt="Typing SVG">
+&#x20; \</a>
+\</p>
 
----
-
-### 🧰 My Data Science Toolkit
-
-**Languages & Data Manipulation**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-**Machine Learning & AI**
-
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-**Visualization & Tools**
-
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Power BI](https://img.shields.io/badge/PowerBI-1964BE?style=for-the-badge&logo=tableau&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=martinmwau1-beep&style=for-the-badge&color=blue&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=martinmwau1-beep\&style=for-the-badge\&color=blue\&label=PROFILE+VISITORS)">
+\</p>
 
 ---
 
-### 🔬 What I'm Working On
+## 🦊 About Me
 
-- 🤖 Building machine learning and predictive models.
-- 📊 Exploring datasets and uncovering meaningful insights.
-- 🌍 Developing data-driven solutions to African challenges.
-- 🧠 Exploring Artificial Intelligence and deep learning.
-- 🚀 Building projects that turn raw data into actionable intelligence.
+I'm a Computer Science graduate and aspiring Data Scientist passionate about uncovering hidden patterns, building predictive models, and using data and AI to solve real-world problems.
 
----
+I believe every dataset has a story. My mission is to discover it, understand it, and turn it into meaningful intelligence.
 
-### 🏆 Featured Projects
-
-| Project | Description |
-|---|---|
-| 📈 [Investment Readiness Prediction – Streamlit App](https://predictiveminds.streamlit.app/) | Interactive application for assessing investment readiness using Kenya's household financial inclusion data. |
-| 💻 [Investment Readiness Prediction – GitHub Repository](https://github.com/cyrus1557/investment-readiness-capstone-project) | Project source code, data analysis, predictive modelling, and implementation. |
+- 🎓 Computer Science Graduate – Maseno University
+- 📊 Data Science Training – Moringa School
+- 🌍 Based in Kenya
+- 🤖 Interested in Machine Learning, AI and Predictive Analytics
+- 🚀 Open to Data Science and Data Analytics opportunities
 
 ---
 
-### 👀 Profile Visitors
+## ⚡ My Data Science Arsenal
 
-![Profile Views](https://komarev.com/ghpvc/?username=martinmwau1-beep&color=blue&style=for-the-badge&label=PROFILE+VIEWS)
+**🐍 Languages & Data Manipulation**
 
-## 📊 GitHub Stats
 
-<div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=martinmwau1-beep&show_icons=true&theme=dark&bg_color=151515&hide_border=true" width="32%" />
+\
 
-<img src="https://streak-stats.demolab.com/?user=martinmwau1-beep&theme=dark&background=151515&hide_border=true" width="32%" />
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=martinmwau1-beep&layout=compact&theme=dark&bg_color=151515&hide_border=true" width="32%" />
+**🤖 Machine Learning & AI**
 
-</div>
+\
 
-----
 
-### 🎯 My Philosophy
+**📊 Visualization & Development Tools**
 
-*"Data is everywhere. Insights are hidden. My job is to find them."*
 
-🐍 Eat. Sleep. Code. Analyse. Repeat.
+
+\
+
 
 ---
 
-### 🤝 Let's Connect
+## 🔬 What I'm Exploring
 
-I'm always open to learning, collaboration, data science opportunities and interesting projects.
+| Area                       | Current Focus                                 |
+| -------------------------- | --------------------------------------------- |
+| 🤖 Machine Learning        | Predictive modelling and model evaluation     |
+| 📊 Data Analytics          | Data exploration and statistical insights     |
+| 🌍 African Innovation      | Data-driven solutions to African challenges   |
+| 🧠 Artificial Intelligence | Exploring AI and deep learning                |
+| 🚀 Applied Data Science    | Turning raw data into actionable intelligence |
 
-🌍 Kenya | 💻 Open to Data Science Opportunities
+---
 
-🔗 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/martin-mwau-934781456)
+## 🏆 Featured Projects
 
-💻 **GitHub:** [View my projects](https://github.com/martinmwau1-beep)
+### 📈 Investment Readiness Prediction – Kenya
+
+An interactive data science project exploring factors associated with formal investment participation using Kenya's financial inclusion data.
+
+\<p align="center">   \<a href="[https://predictiveminds.streamlit.app/](https://predictiveminds.streamlit.app/)">     \<img src="[https://img.shields.io/badge/🚀\_LIVE_DEMO-Visit_Application-2563EB?style=for-the-badge](https://img.shields.io/badge/🚀_LIVE_DEMO-Visit_Application-2563EB?style=for-the-badge)">   \</a>   \<a href="[https://github.com/cyrus1557/investment-readiness-capstone-project](https://github.com/cyrus1557/investment-readiness-capstone-project)">     \<img src="[https://img.shields.io/badge/💻\_SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/💻_SOURCE_CODE-GitHub-181717?style=for-the-badge\&logo=github)">   \</a> \</p>
+
+---
+
+## 📊 GitHub Performance
+
+\<p align="center">
+&#x20; \<img src="[https://github-stats-extended.vercel.app/api?username=martinmwau1-beep&show_icons=true&theme=dark&bg_color=151515&hide_border=true](https://github-stats-extended.vercel.app/api?username=martinmwau1-beep\&show_icons=true\&theme=dark\&bg_color=151515\&hide_border=true)" width="32%">
+&#x20; \<img src="[https://github-stats-extended.vercel.app/api/top-langs/?username=martinmwau1-beep&layout=compact&theme=dark&bg_color=151515&hide_border=true](https://github-stats-extended.vercel.app/api/top-langs/?username=martinmwau1-beep\&layout=compact\&theme=dark\&bg_color=151515\&hide_border=true)" width="32%">
+&#x20; \<img src="[https://streak-stats.demolab.com/?user=martinmwau1-beep&theme=dark&background=151515&hide_border=true](https://streak-stats.demolab.com/?user=martinmwau1-beep\&theme=dark\&background=151515\&hide_border=true)" width="32%">
+\</p>
+
+---
+
+## 🎯 My Philosophy
+
+\<p align="center">
+&#x20; \<i>"Data is everywhere. Insights are hidden. My job is to find them."\</i>
+\</p>
+
+\<p align="center">
+&#x20; 🐍 EAT. SLEEP. CODE. ANALYSE. REPEAT.
+\</p>
+
+---
+
+## 🤝 Let's Connect
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/martin-mwau-934781456/](https://www.linkedin.com/in/martin-mwau-934781456/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)">   \</a>   \<a href="[https://github.com/martinmwau1-beep](https://github.com/martinmwau1-beep)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)">   \</a>   \<a href="[https://predictiveminds.streamlit.app/](https://predictiveminds.streamlit.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge\&logo=streamlit\&logoColor=white)">   \</a> \</p>
+
+\<p align="center">   🌍 Kenya | 💻 Open to Data Science Opportunities \</p>
