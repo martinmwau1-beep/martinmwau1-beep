@@ -3,9 +3,10 @@
   <img src="Futuristic Data Analytics Banner.png"
        alt="Martin - The Data Nerd"
        width="40%"
-       align="right">
+       align="right"
+       vspace="20">
 
-  ### 👋 Hey, I'm Martin — The Data Nerd
+  ## 👋 Hey, I'm Martin — The Data Nerd
   <br><br>
   <strong>🧠 DATA SCIENCE & ANALYTICS</strong>
   <br><br>
