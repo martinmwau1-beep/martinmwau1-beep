@@ -13,7 +13,6 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=378ADD&center=false&vCenter=true&width=420&lines=Turning+Data+Into+Intelligence;Exploring+Machine+Learning;Building+Predictive+Models;Transforming+Data+Into+Insights" alt="Typing SVG">
   </a>
 </div>
-<br clear="all">
 
 ---
 
