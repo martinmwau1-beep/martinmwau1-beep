@@ -60,13 +60,11 @@ I believe every dataset has a story. I'm here to find it!
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=martinmwau1-beep&show_icons=true&theme=dark&bg_color=151515&hide_border=true" width="42%" />
+<img src="https://github-stats-extended.vercel.app/api?username=martinmwau1-beep&show_icons=true&theme=dark&bg_color=151515&hide_border=true" width="32%" />
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=martinmwau1-beep&layout=compact&theme=dark&bg_color=151515&hide_border=true" width="35%" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=martinmwau1-beep&layout=compact&theme=dark&bg_color=151515&hide_border=true" width="32%" />
 
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=martinmwau1-beep&theme=dark&background=151515&hide_border=true" width="50%" />
+<img src="https://streak-stats.demolab.com/?user=martinmwau1-beep&theme=dark&background=151515&hide_border=true" width="32%" />
 
 </div>
 ----
