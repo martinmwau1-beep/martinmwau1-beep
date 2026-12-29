@@ -1,20 +1,21 @@
- <table>
-  <tr>
-    <td width="35%" align="center" valign="middle">
-      <img src="Futuristic Data Analytics Banner.png"
-           alt="Martin - The Data Nerd"
-           width="250">
-    </td>
-    <td width="65%" align="center" valign="middle">
-      <h2>👋 Hey, I'm Martin — The Data Nerd</h2>
-      <strong>🧠 DATA SCIENCE & ANALYTICS</strong>
-      <br><br>
-      <a href="https://git.io/typing-svg">
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=378ADD&center=true&vCenter=true&width=420&lines=Turning+Data+Into+Intelligence;Exploring+Machine+Learning;Building+Predictive+Models;Transforming+Data+Into+Insights" alt="Typing SVG">
-      </a>
-    </td>
-  </tr>
-</table>
+ <p align="left">
+  <img src="Futuristic Data Analytics Banner.png"
+       alt="Martin - The Data Nerd"
+       width="33%"
+       align="left">
+
+  <h2>👋 Hey, I'm Martin — The Data Nerd</h2>
+
+  <strong>🧠 DATA SCIENCE & ANALYTICS</strong>
+
+  <br><br>
+
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=378ADD&center=false&vCenter=true&width=420&lines=Turning+Data+Into+Intelligence;Exploring+Machine+Learning;Building+Predictive+Models;Transforming+Data+Into+Insights" alt="Typing SVG">
+  </a>
+</p>
+
+<br clear="left">
 
 ---
 
