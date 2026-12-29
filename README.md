@@ -39,13 +39,31 @@ I believe every dataset has a story. I'm here to find it!
 </p>
 ---
 
-### 🔬 What I'm Working On
+🔬 What I'm Exploring
 
-- 🤖 Building machine learning and predictive models.
-- 📊 Exploring datasets and uncovering meaningful insights.
-- 🌍 Developing data-driven solutions to African challenges.
-- 🧠 Exploring Artificial Intelligence and deep learning.
-- 🚀 Building projects that turn raw data into actionable intelligence.
+Area
+
+Current Focus
+
+🤖 Machine Learning
+
+Predictive modelling and model evaluation
+
+📊 Data Analytics
+
+Data exploration and statistical insights
+
+🌍 African Innovation
+
+Data-driven solutions to African challenges
+
+🧠 Artificial Intelligence
+
+Exploring AI and deep learning
+
+🚀 Applied Data Science
+
+Turning raw data into actionable intelligence
 
 ---
 
