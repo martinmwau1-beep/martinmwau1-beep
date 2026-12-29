@@ -4,7 +4,7 @@
        width="40%"
        align="right">
 
- <p5><strong>👋 Hey, I'm Martin — The Data Nerd</strong></p5>
+ <strong>👋 Hey, I'm Martin — The Data Nerd</strong>
   <strong>🧠 DATA SCIENCE & ANALYTICS</strong>
 
   <br><br>
