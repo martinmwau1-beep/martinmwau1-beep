@@ -63,22 +63,32 @@ I believe every dataset has a story. I'm here to find it!
 
 ---
 
+
+
 ## 🏆 Featured Projects
 
-### 📈 Investment Readiness Prediction – Kenya
+### 📈 1. Investment Readiness Prediction – Kenya
 
 An interactive data science project exploring factors associated with formal investment participation using Kenya's financial inclusion data.
 
-<p align="center">
-  <a href="https://predictiveminds.streamlit.app/">
-    <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Application-2563EB?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo">
-  </a>
-  <a href="https://github.com/cyrus1557/investment-readiness-capstone-project">
-    <img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code">
-  </a>
-</p>
+\<p align="center">   \<a href="[https://predictiveminds.streamlit.app/](https://predictiveminds.streamlit.app/)">     \<img src="[https://img.shields.io/badge/LIVE_DEMO-Visit_Application-2563EB?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/LIVE_DEMO-Visit_Application-2563EB?style=for-the-badge\&logo=streamlit\&logoColor=white)" alt="Live Demo">   \</a>   \<a href="[https://github.com/cyrus1557/investment-readiness-capstone-project](https://github.com/cyrus1557/investment-readiness-capstone-project)">     \<img src="[https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Source Code">   \</a> \</p>
+
+### 💳 2. Loan Approval Prediction
+
+A machine learning project focused on financial loan risk analysis and loan approval prediction.
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/martinmwau1-beep/loan-approval-prediction/blob/main/financial_loan_risk%20(2).ipynb](https://github.com/martinmwau1-beep/loan-approval-prediction/blob/main/financial_loan_risk%20\(2\).ipynb)">
+&#x20;   \<img src="[https://img.shields.io/badge/VIEW_NOTEBOOK-Explore_Project-7C3AED?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/VIEW_NOTEBOOK-Explore_Project-7C3AED?style=for-the-badge\&logo=jupyter\&logoColor=white)" alt="View Notebook">
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/martinmwau1-beep/loan-approval-prediction](https://github.com/martinmwau1-beep/loan-approval-prediction)">
+&#x20;   \<img src="[https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Source Code">
+&#x20; \</a>
+\</p>
 
 ---
+
+
 
 ## 📊 GitHub Stats
 
