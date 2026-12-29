@@ -51,12 +51,20 @@ I believe every dataset has a story. I'm here to find it!
 
 ---
 
-### 🏆 Featured Projects
+## 🏆 Featured Projects
 
-| Project | Description |
-|---|---|
-| 📈 [Investment Readiness Prediction – Streamlit App](https://predictiveminds.streamlit.app/) | Interactive application for assessing investment readiness using Kenya's household financial inclusion data. |
-| 💻 [Investment Readiness Prediction – GitHub Repository](https://github.com/cyrus1557/investment-readiness-capstone-project) | Project source code, data analysis, predictive modelling, and implementation. |
+### 📈 Investment Readiness Prediction – Kenya
+
+An interactive data science project exploring factors associated with formal investment participation using Kenya's financial inclusion data.
+
+\<p align="center">
+&#x20; \<a href="[https://predictiveminds.streamlit.app/](https://predictiveminds.streamlit.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LIVE_DEMO-Visit_Application-2563EB?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/LIVE_DEMO-Visit_Application-2563EB?style=for-the-badge\&logo=streamlit\&logoColor=white)" alt="Live Demo">
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/cyrus1557/investment-readiness-capstone-project](https://github.com/cyrus1557/investment-readiness-capstone-project)">
+&#x20;   \<img src="[https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Source Code">
+&#x20; \</a>
+\</p>
 
 ---
 
