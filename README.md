@@ -6,19 +6,12 @@
   
 ## 👋 Hey, I'm Martin — The Data Nerd
 
-<p align="center">
-  <strong>🧠 DATA SCIENCE & ANALYTICS</strong>
-</p>
+\<p align="center">   \<strong>🧠 DATA SCIENCE & ANALYTICS\</strong> \</p>
 
-<p align="center">
-  <img src="https://gifdb.com/images/high/coding-animated-laptop-flow-stream-ja04010rm5o68zfk.gif" width="200" align="left" alt="Cartoon-style coding animation">
+\<p align="center">   \<img src="YOUR_RAW_GITHUB_GIF_URL" width="200" align="left" alt="Cartoon developer working on a laptop">   \<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">     \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=378ADD&center=true&vCenter=true&width=420&lines=Turning+Data+Into+Intelligence;Exploring+Machine+Learning;Building+Predictive+Models;Transforming+Data+Into+Insights](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=18\&pause=1000\&color=378ADD\&center=true\&vCenter=true\&width=420\&lines=Turning+Data+Into+Intelligence;Exploring+Machine+Learning;Building+Predictive+Models;Transforming+Data+Into+Insights)" alt="Typing SVG">   \</a> \</p>
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=378ADD&center=true&vCenter=true&width=420&lines=Turning+Data+Into+Intelligence;Exploring+Machine+Learning;Building+Predictive+Models;Transforming+Data+Into+Insights" alt="Typing SVG">
-  </a>
-</p>
+\<br clear="left">
 
-<br clear="left">
 
 ---
 
