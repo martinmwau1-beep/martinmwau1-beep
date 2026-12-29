@@ -4,16 +4,16 @@
        width="100%">
 </p>
   
-# 👋 Hey, I'm Martin — The Data Nerd | DATA SCIENCE & ANALYTICS 🧠
+## 👋 Hey, I'm Martin — The Data Nerd
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=378ADD&center=true&vCenter=true&width=600&lines=Turning+Data+Into+Intelligence;Exploring+Machine+Learning;Building+Predictive+Models;Transforming+Data+Into+Insights" alt="Typing SVG">
-  </a>
+  <strong>🧠 DATA SCIENCE & ANALYTICS</strong>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=martinmwau1-beep&style=for-the-badge&color=blue&label=PROFILE+VISITORS" alt="Profile Visitors">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=378ADD&center=true&vCenter=true&width=600&lines=Turning+Data+Into+Intelligence;Exploring+Machine+Learning;Building+Predictive+Models;Transforming+Data+Into+Insights" alt="Typing SVG">
+  </a>
 </p>
 
 ---
