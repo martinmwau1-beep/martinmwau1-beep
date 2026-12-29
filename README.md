@@ -3,24 +3,12 @@
        alt="Martin The Data Nerd - Vintage Data Detective"
        width="100%">
 </p>
+
 ## 👋 Hey, I'm Martin — The Data Nerd
 
-<p align="center">
-  <strong>🧠 DATA SCIENCE & ANALYTICS</strong>
-</p>
+\<p align="center">   \<strong>🧠 DATA SCIENCE & ANALYTICS\</strong> \</p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/martinmwau1-beep/martinmwau1-beep/main/colored_sketch_cartoon_developer.gif" width="220" align="left" alt="Coloured 2D cartoon developer animation">
-
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=378ADD&center=true&vCenter=true&width=420&lines=Turning+Data+Into+Intelligence;Exploring+Machine+Learning;Building+Predictive+Models;Transforming+Data+Into+Insights" alt="Typing SVG">
-  </a>
-</p>
-
-<br clear="left">
-
-
-
+\<p align="center">   \<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">     \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=378ADD&center=true&vCenter=true&width=600&lines=Turning+Data+Into+Intelligence;Exploring+Machine+Learning;Building+Predictive+Models;Transforming+Data+Into+Insights](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=18\&pause=1000\&color=378ADD\&center=true\&vCenter=true\&width=600\&lines=Turning+Data+Into+Intelligence;Exploring+Machine+Learning;Building+Predictive+Models;Transforming+Data+Into+Insights)" alt="Typing SVG">   \</a> \</p>
 
 ---
 
