@@ -3,8 +3,8 @@
   <img src="Futuristic Data Analytics Banner.png"
        alt="Martin - The Data Nerd"
        width="40%"
-       align="right"
-       z-index: 9999;>
+       top: 20px
+       align="right">
 
   ## 👋 Hey, I'm Martin — The Data Nerd
   <br><br>
