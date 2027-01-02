@@ -1,4 +1,8 @@
-
+<div align="center">
+  <img src="network-particle-background.gif"
+       width="100%"
+       alt="Animated green particle network background">
+</div>
 <div>
     <h2>👋 Hey, I'm Martin — The Data Nerd</h2>
   <img src="Futuristic Data Analytics Banner.png"
