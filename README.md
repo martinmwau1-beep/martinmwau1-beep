@@ -1,15 +1,3 @@
-<div align="center">
-  <img src="<div align="center">
-  <img src="network-particle-background.gif"
-       width="100%"
-       alt="Hey, I'm Martin — The Data Nerd">
-</div>
-
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=378ADD&center=true&vCenter=true&width=420&lines=Turning+Data+Into+Intelligence;Exploring+Machine+Learning;Building+Predictive+Models;Transforming+Data+Into+Insights">
-  </a>
-
 <div>
     <h2>👋 Hey, I'm Martin — The Data Nerd</h2>
   <img src="Futuristic Data Analytics Banner.png"
